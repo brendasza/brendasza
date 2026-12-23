@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4F9A,100:FFB3D9&height=220&section=header&text=Brenda%20Cristina&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Estudante%20de%20Inform%C3%A1tica%20%7C%20Desenvolvedora%20em%20forma%C3%A7%C3%A3o&descSize=18&descAlignY=58" alt="Banner Brenda Cristina" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4F9A,100:FFB3D9&height=220&section=header&text=Brenda%20Cristina&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=T%C3%A9cnica%20em%20Inform%C3%A1tica%20%7C%20Desenvolvedora%20Full%20Stack&descSize=18&descAlignY=58" alt="Banner Brenda Cristina" />
 <a href="https://github.com/brendasza">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=FF4F9A&center=true&vCenter=true&width=640&lines=Tecnologia+%2B+Educa%C3%A7%C3%A3o+%2B+Impacto+social;Desenvolvimento+de+software+e+inova%C3%A7%C3%A3o;Em+busca+de+inicia%C3%A7%C3%A3o+cient%C3%ADfica;Interesse+em+an%C3%A1lise+de+dados" alt="Frases animadas" />
 </a>
@@ -23,9 +22,7 @@
 
 ## Sobre mim
 
-Sou estudante do curso técnico em **Informática no CEFET/RJ** e tenho interesse em **desenvolvimento de software, tecnologia e inovação**. Gosto de explorar ideias e criar projetos que conectam **tecnologia, educação e impacto social**.
-
-Participo de iniciativas como **VitalCare**, **Conecta**, **Programando em Blocos** e **Sociologia Digital**, unindo conhecimento técnico, criatividade e colaboração.
+Sou **Técnica em Informática formada pelo CEFET/RJ**, com interesse em **desenvolvimento de software, Ciência de Dados e inteligência artificial**. Participei de iniciativas como **VitalCare, Conecta, Programando em Blocos e Sociologia Digital**, desenvolvendo soluções que conectam tecnologia, educação e impacto social. Busco aprimorar minhas habilidades e explorar novas possibilidades na área de tecnologia e análise de dados.
 
 <br/>
 
@@ -34,8 +31,8 @@ Participo de iniciativas como **VitalCare**, **Conecta**, **Programando em Bloco
 | | |
 | :--- | :--- |
 | 🔬 **Pesquisa** | Iniciação científica, pesquisa e extensão universitária |
-| 📊 **Estudos** | Análise e tratamento de dados com Python |
-| 💻 **Prática** | Desenvolvimento web, jogos educativos e projetos colaborativos |
+| 📊 **Estudos** | Análise e Ciência de dados |
+| 💻 **Prática** | Desenvolvimento Full Stack, análise de dados, projetos tecnológicos e soluções inovadoras.
 | 🤝 **Colaboração** | Aberta a projetos com impacto social e educacional |
 
 <br/>
@@ -45,7 +42,7 @@ Participo de iniciativas como **VitalCare**, **Conecta**, **Programando em Bloco
 | Projeto | Descrição | Área |
 | :--- | :--- | :--- |
 | 💖 **VitalCare** | Aplicativo mobile para acompanhamento de indicadores de saúde. | `Saúde` `Mobile` |
-| 🌐 **Conecta** | Plataforma que conecta pessoas e projetos da comunidade escolar. | `Comunidade` `Web` |
+| 🌐 **Conecta UFCI** | Plataforma que conecta pessoas e projetos da comunidade escolar. | `Comunidade` `Web` |
 | 🌱 **Programando em Blocos** | Jogos educativos desenvolvidos no Scratch. | `Educação` `Scratch` |
 | 🧩 **Sociologia Digital** | Tecnologia, impressão 3D e acessibilidade no ensino de Sociologia. | `Educação` `Acessibilidade` |
 
